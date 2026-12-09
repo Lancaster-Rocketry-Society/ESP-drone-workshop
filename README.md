@@ -18,16 +18,6 @@ Step-by-step notebooks for getting the ESP32 micro drones flying, then flying th
 
 **Which computer?** Part 1 needs a computer with a USB port for the drone. The Python project's practice section works on any university PC. Flying the **real** drone from Python needs a **laptop with Wi-Fi**, because the laptop joins the drone's own Wi-Fi network and most desktop PCs have no Wi-Fi.
 
-## For organisers
-
-### Putting this on GitHub
-
-1. Sign in at [github.com](https://github.com) (a society account works well, so it outlives any one committee).
-2. Click **+** at the top right, then **New repository**. Name it `ESP-drone-workshop`, set it to **Public**, leave "Add a README" unticked, and click **Create repository**.
-3. On the empty repository page, click **uploading an existing file**. Drag in all four files (`README.md`, `xwdrone.py` and both notebooks) and click **Commit changes**.
-4. Give students the link: `https://github.com/Lancaster-Rocketry-Society/ESP-drone-workshop`.
-
-GitHub is optional. Sharing the same four files as one ZIP on Moodle, Teams or OneDrive works just as well, as long as they stay together in one folder.
 
 ### Before the first session
 
